@@ -1,0 +1,126 @@
+body {
+    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+    color: #515076;
+    background-image: url('/images/Dandelions.png');
+    background-repeat: no-repeat;
+    background-position-x: calc(100%/2 - 160px);
+    background-size: 790px auto;
+}
+
+.product_list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 45px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 1110px;
+    margin-left: 85px;
+    
+    
+}
+
+.title {
+    font-size: 70px;
+    line-height: 78px;
+    margin-top: 220px;
+    margin-bottom: 110px;
+    margin-left: 217px;
+    margin-right: 217px;
+}
+
+.category {
+    color: #A5A3B9;
+    font-size: 12px;
+    width: 171px;
+    font-weight: 400px;
+    line-height: 24px;
+    top: 708px;
+    
+}
+
+.product_name {
+    width: 220px;
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 700;
+    font-style: bold;
+}
+
+.feature {
+    width: 287px;
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 400;
+    top: 769px;
+    left: 110px;
+    font-style: regular;
+}
+
+.structure {
+    font-size: 13px;
+    font-weight: 400;
+    top: 820px;
+    left: 110px;
+    width: 49px;
+    line-height: 18px;
+    font-style: regular;
+}
+
+.composition-list {
+    
+    
+   
+
+  
+}
+
+.ingredients {
+    font-size: 13px;
+    font-weight: 400;
+    top: 843px;
+    left: 125px;
+    width: 237px;
+    line-height: 18px;
+    font-style: regular;
+    margin-bottom: 5px;
+}
+
+.price_flex {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    
+}
+
+.price {
+    width: 56px;
+    height: 24px;
+    top: 932px;
+    left: 110px;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.price_sum {
+    width: 73px;
+    height: 24px;
+    top: 932px;
+    left: 327px;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.product_card {
+    box-sizing: border-box;
+    width: 340px;
+    height: 573px;
+    background-color: #F7F7FA;
+    padding: 25px;
+}
